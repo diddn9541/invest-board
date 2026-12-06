@@ -1,5 +1,5 @@
 /* 서비스워커: 앱 껍데기는 캐시, data.json 은 네트워크 우선(새 글이 바로 보이게) */
-const VERSION = "v202612070043";
+const VERSION = "v202612070600";
 const SHELL = "shell-" + VERSION;
 const DATA = "data-" + VERSION;
 const SHELL_FILES = [
