@@ -2,7 +2,7 @@
  "meta": {
   "title": "누적형 투자 게시판",
   "summary": "매일 아침 한 편씩 쌓이는 투자 게시판입니다. 오늘의 글을 읽고, 종목별 노트와 공부 노트에서 판단이 어떻게 바뀌어 왔는지 복습합니다.",
-  "updated": "2026-12-07T06:00",
+  "updated": "2026-12-07T09:50",
   "disclaimer": "봇들의 기록을 모아 정리한 것입니다. 투자 조언이 아닙니다.",
   "schema": "v3: issues(날짜별 아침글, 최신순) + notes(위키형 노트: 종목/공부/일정/복기/목표, versions 로 버전 누적). 목표(type=goal) 노트는 goals[]{id,title,category,due,due_label,confirmed,status(대기/진행/완료),result,why,good,bad,source{label,url}} 를 가지며 '목표' 탭에 체크리스트로 보임. 읽을거리(reads[]: date(KST 노출일), published, title, url, source, lang, topic, summary, why, minutes, note)는 '읽을거리' 탭과 아침글 아래 '오늘의 읽을거리' 카드에 보임. tickers/study/calendar 는 예전 구조 호환용."
  },
@@ -2058,6 +2058,47 @@
        "url": "https://finance.yahoo.com/quote/%5ETNX/history/"
       }
      ]
+    },
+    {
+     "condition": "OpenAI 연환산 매출과 4분기 내부 목표 대비 격차 (WSJ·공식 발표)",
+     "latest": "WSJ 보도(CNBC 전재, 12/3 미국·12/4 KST): 11월 말 연환산 매출 약 $50B, 9월 말과 거의 같고 내부 목표보다 약 20% 낮음. 회사는 광고 사업이 빠르게 커지고 있다고 함. 공식 확인은 아직 없음. (12/7 확인)",
+     "reached": "관찰 중 (보도 기준 약 20% 격차, 공식 확인 전)",
+     "links": [
+      {
+       "label": "CNBC (12/4, WSJ 전재)",
+       "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+      }
+     ]
+    },
+    {
+     "condition": "TeraWulf 약 $5B 채권의 가격·규모·발행 여부 (보도된 발행 계획. Google은 Anthropic 임대 의무의 일부를 보증하며, 채권 자체를 보증하지 않음)",
+     "latest": "12/3~4 FT·Reuters 보도 기준으로는 아직 발행 계획 단계('며칠 안에 출시 예정'). Reuters는 보도를 확인하지 못했고, 회사 공식 발표도 없음. 12/7 아침 EDGAR 조회에서 11/28 이후 신규 공시 없음. 금리·최종 규모는 확인 중. (12/7 확인)",
+     "reached": "미도달 (발행 전, 금리 미정)",
+     "links": [
+      {
+       "label": "Reuters (12/4, FT 보도)",
+       "url": "https://www.reuters.com/5f374b32b07b/technology/ai-data-center-firm-terawulf-looks-raise-5-billion-bonds-ft-reports-2026-12-04/"
+      },
+      {
+       "label": "Perennial (Google 임대 보증 구조)",
+       "url": "https://perennialmarkets.com/terawulf-project-bond-anthropic-google/"
+      },
+      {
+       "label": "SEC EDGAR TeraWulf 제출 목록",
+       "url": "https://data.sec.gov/submissions/CIK0001083301.json"
+      }
+     ]
+    },
+    {
+     "condition": "OpenAI 매출 보도 이후, 다음 CoreWeave·Nebius 담보(자산담보) 대출의 스프레드",
+     "latest": "충격 이후 첫 거래는 아직 없음. 직전 기준점은 CoreWeave 약 $4.35B 담보 대출(12/3 가격 결정) SOFR+300bp, 수익률 약 7.4%, 주문은 발행액의 2배 이상. 이 가격은 OpenAI 보도 이전에 정해졌습니다. (12/7 확인)",
+     "reached": "미도달 (충격 이후 첫 거래 없음)",
+     "links": [
+      {
+       "label": "Yahoo Finance (12/4, Bloomberg 전재)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-shows-markets-open-chip-163401708.html"
+      }
+     ]
     }
    ],
    "versions": [
@@ -2079,6 +2120,12 @@
      "change": "주말 점검 — QQQ 3개 선 미도달(12/4 $654.41), IREN 조달·Horizon 공시 없음, CoreWeave 편출 예상 은행 J.P. Morgan 확인, NBIS 브리지 전환 공시 없음, 10년물 5%대 유지",
      "by": "에이전트",
      "tag": "1207"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-07",
+     "change": "회장님 승인으로 보조 항목 3개 추가 — OpenAI 연환산 매출과 Q4 목표 격차(보도 기준 약 $50B·약 20% 미달, 공식 확인 전), TeraWulf 약 $5B 채권(발행 계획·금리 확인 중, Google은 임대 의무 일부 보증이지 채권 보증 아님), 다음 CoreWeave·Nebius 담보 대출 스프레드(충격 이후 첫 거래 없음, 직전 기준점 12/3 SOFR+300bp)",
+     "by": "에이전트"
     }
    ],
    "related": [
