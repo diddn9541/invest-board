@@ -788,6 +788,7 @@
             (x) => `<li>
               <div class="p-head">${esc(x.event)}${x.when ? ` <span class="when">${esc(x.when)}</span>` : ""}</div>
               ${kv("기존 논지", x.thesis)}
+              ${kv("실제 결과", x.result)}
               ${kv("좋은 경우", x.good)}
               ${kv("보통 경우", x.base)}
               ${kv("나쁜 경우", x.bad)}
